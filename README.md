@@ -69,6 +69,8 @@ Open-source contributions:
 
 | Date begun | Project name | Description of change | Date completed |
 | :--------- | :----------- | :-------------------- | :------------- |
+| 2026-12-22 | **installing-digital-image-windows-wine.md** | [released revision 2](https://gist.github.com/Broken-Diamond/1b471593acb2ddc5874863688f3f3dec/revisions) | 2026-12-22 |
+| 2026-12-21 | **installing-digital-image-windows-wine.md** | [released revision 1](https://gist.github.com/Broken-Diamond/1b471593acb2ddc5874863688f3f3dec/revisions) | 2026-12-21 |
 | 2026-10-13 | **pigmatic-font** | [released version 1.0](https://github.com/Broken-Diamond/pigmatic-font/releases/tag/v1.0.0) | 2026-10-13 |
 | 2026-06-28 | **TARS:** | [minor improvements to the README](https://github.com/thepylot/TARS/pull/5) | not yet |
 | 2026-06-17 | **Backdown:** | [went further, improving code comments](https://github.com/Canop/backdown/pull/10) | 2026-06-17 |
